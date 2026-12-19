@@ -1,0 +1,8 @@
+sign 1 p 2 folded 2.4075983277986267 absolute difference 9.944e-16
+sign 1 p 3 folded 2.2520625934365205 absolute difference 1.208e-15
+sign 1 p 10 folded 1.8000050558152457 absolute difference 3.428e-15
+sign 1 p 129 folded 2.0339253606928044 absolute difference 3.297e-14
+sign -1 p 2 folded 2.4085678502489934 absolute difference 1.667e-15
+sign -1 p 3 folded 2.2515095744883606 absolute difference 6.626e-16
+sign -1 p 10 folded 1.800153026059333 absolute difference 1.483e-15
+sign -1 p 129 folded 2.0339140163583066 absolute difference 7.14e-14

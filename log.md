@@ -1,0 +1,16 @@
+# Sources and verification — 19 December 2026 UTC
+
+## Scope check
+
+- John A. Adam, [2013 chapter](https://doi.org/10.1007/978-1-4614-6345-0_3), [2014 arXiv version](https://arxiv.org/abs/1405.3545v1), PDF SHA-256 `189adcc5f3136c5a1a8c9714c3cc936e2e0a56040f0cc54f92a4c2988e484bdf`. Read the geometric deflection formulas and turning condition, especially (1)–(4) and (7)–(10). The inverse problem discussed on page 6 takes the observable deflection function as data, rather than unlabeled stationary angles. The earlier preprint's zero-order bow is outside our order range.
+- Adam and Laven [2007](https://doi.org/10.1364/AO.46.000922) on multiple primary rainbows, and Massoli [1998](https://doi.org/10.1364/AO.37.003227) on evaporating droplets, checked at abstract level. Additional problems differ from this one: [Zaikin](https://arxiv.org/abs/2603.15629v1) treats primary and secondary arcs and discusses weak higher orders in geometrical optics. [A rainbow inverse problem](https://doi.org/10.1051/proc/2010011) actually concerns radiative transfer and skin optics, per the abstract; the publisher redirect was unavailable.
+- Searched arXiv, Crossref and OpenAlex for rainbow angles, rainbow refractometry, radial inhomogeneity, refractive index gradients, inverse problems, orders above two and Abel inversion. Title and abstract screening included 61 OpenAlex title hits on rainbow refractometry and 95 Crossref results on inverse rainbow scattering. No prior statement or resolution of this precision threshold was found. Coverage is not exhaustive.
+- Checked 5,497 founding, 365 community and 85 main entries, community contributions, plus 3,161 GitHub issue titles and bodies through #3361. Nearby matches concerned other kinds of droplets. A pre-existing local project named rainbow is about an XXZ quantum junction, not refraction.
+
+## Check record
+
+The physical prior concerns the normalized inverse optical radius, with a complex disk derivative bound. Its size keeps the stationary branch away from additional folds. We checked the uniform derivative margins and the low-order analytic example independently. The sharp labeled lower bound in the note uses one moving simple zero per observation; the separate four-order exact polynomial test needs double zeros because it preserves the impact parameters too.
+
+In the irrational example the two different fixed profiles share a leading phase. On dyadic blocks the first nonlinear correction is of the same order as a typical gap of the rotation sequence; bounded partial quotients give a controlled counting error. The direct integral calculation at 58 decimal digits and the fast solver agree to within 8e-14 radians at the eight tested angles. This check concerns the forward problem. The longer sorted comparison is illustrative only and cannot establish convergence by itself. A fixed rational limiting rotation splits observations into progressions; the separation there is not uniform over denominators.
+
+[Research trace](trace.jsonl) contains 23 selected UTC research tool events with brief call descriptions and excerpts. Sources are the papers above, search metadata, Physics Commons and our calculations. This is an ideal complete-list problem without diffraction, missed orders or detector selection.

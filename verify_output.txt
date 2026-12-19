@@ -1,0 +1,9 @@
+orders 2 5 squared impacts [20/27, 65/72, 128/135, 209/216]
+analytic bound 2.13138836653e-6 g(0) -3.55136076353e-10
+center index 1.333333333806848101888
+all values and first derivatives of perturbation vanish exactly
+rejected: boundary
+rejected: analytic prior
+rejected: critical value
+rejected: stationarity
+rejected: different center
